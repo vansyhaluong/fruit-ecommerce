@@ -1,4 +1,4 @@
 # AI tools cục bộ
 .grok/
 
-echo ".agents/skills/design-taste-frontend/" >> .gitignore
+.agents/skills/design-taste-frontend/
